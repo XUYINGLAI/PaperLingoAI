@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- PaperLingo 原创装饰纹理「奶滴鳞片」· 120×120 无缝平铺 · 本项目原创，随项目分发
+       用法：CSS background-image + background-size: 120px 120px，透明度已在描边中给出（约 6%），不要再叠加 opacity。 -->
+  <g fill="none" stroke="#C79A3E" stroke-opacity="0.12" stroke-width="2">
+    <path d="M0 30 A30 30 0 0 1 60 30 M60 30 A30 30 0 0 1 120 30"/>
+    <path d="M-30 60 A30 30 0 0 1 30 60 M30 60 A30 30 0 0 1 90 60 M90 60 A30 30 0 0 1 150 60"/>
+    <path d="M0 90 A30 30 0 0 1 60 90 M60 90 A30 30 0 0 1 120 90"/>
+  </g>
+  <g fill="#C79A3E" fill-opacity="0.07">
+    <circle cx="30" cy="18" r="2.2"/>
+    <circle cx="90" cy="18" r="2.2"/>
+    <circle cx="0" cy="48" r="2.2"/>
+    <circle cx="60" cy="48" r="2.2"/>
+    <circle cx="120" cy="48" r="2.2"/>
+    <circle cx="30" cy="78" r="2.2"/>
+    <circle cx="90" cy="78" r="2.2"/>
+    <circle cx="0" cy="108" r="2.2"/>
+    <circle cx="60" cy="108" r="2.2"/>
+  </g>
+</svg>

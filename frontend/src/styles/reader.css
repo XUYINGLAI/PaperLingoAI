@@ -1,0 +1,503 @@
+/* =========================================================
+ * PaperLingo AI · 阅读页样式
+ * 三栏布局、响应式抽屉、工具栏下的正文排版、横幅、浮层定位、
+ * 状态页与骨架等。颜色/字号只引用 tokens.css 中的变量。
+ * ========================================================= */
+
+/* ---------- 三栏骨架 ---------- */
+.reader-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--color-bg-surface);
+  overflow: hidden;
+}
+
+.reader-body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.reader-outline {
+  display: none;
+  flex: 0 0 auto;
+  width: var(--layout-outline-md);
+  min-height: 0;
+  background: var(--color-bg-surface);
+  border-right: 1px solid var(--color-border-subtle);
+  overflow: hidden;
+}
+
+.reader-study {
+  display: none;
+  flex: 0 0 auto;
+  width: var(--layout-study-drawer);
+  min-height: 0;
+  background: var(--color-bg-surface);
+  border-left: 1px solid var(--color-border-subtle);
+  overflow: hidden;
+}
+
+.reader-outline > *,
+.reader-study > * {
+  height: 100%;
+}
+
+.reader-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: var(--reader-paper, var(--color-bg-surface));
+  scroll-padding-top: var(--space-3);
+  outline: none;
+}
+
+.reader-content {
+  position: relative;
+  width: 100%;
+  max-width: calc(var(--layout-reading-max) + var(--space-8) * 2);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-8) var(--space-11);
+  font-size: var(--reader-size);
+}
+
+.reader-article {
+  max-width: var(--layout-reading-max);
+  margin: 0 auto;
+}
+
+.reader-drawer-mask {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-drawer);
+  background: var(--color-overlay);
+}
+
+/* ---------- ≥1024：三栏固定可见 ---------- */
+@media (min-width: 1024px) {
+  .reader-outline {
+    display: flex;
+  }
+
+  .reader-study {
+    display: flex;
+  }
+
+  .reader-drawer-mask {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .reader-outline {
+    width: var(--layout-outline-md);
+  }
+
+  .reader-study {
+    width: var(--layout-study-drawer);
+  }
+
+  .reader-content {
+    padding: var(--space-6) var(--space-6) var(--space-11);
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .reader-outline {
+    width: var(--layout-outline-lg);
+  }
+
+  .reader-study {
+    width: var(--layout-study-lg);
+  }
+}
+
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .reader-outline {
+    width: var(--layout-outline-xl);
+  }
+
+  .reader-study {
+    width: var(--layout-study-xl);
+  }
+}
+
+@media (min-width: 1920px) {
+  .reader-outline {
+    width: var(--layout-outline-2xl);
+  }
+
+  .reader-study {
+    width: var(--layout-study-2xl);
+  }
+
+  .reader-content {
+    max-width: calc(var(--layout-reading-max) + var(--space-10) * 2);
+  }
+}
+
+/* ---------- <1024：抽屉模式 ---------- */
+@media (max-width: 1023px) {
+  .reader-outline,
+  .reader-study {
+    display: none;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: calc(var(--z-drawer) + 1);
+    width: min(var(--layout-study-drawer), 86vw);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .reader-outline {
+    left: 0;
+    border-right: 1px solid var(--color-border-subtle);
+  }
+
+  .reader-study {
+    right: 0;
+    border-left: 1px solid var(--color-border-subtle);
+  }
+
+  .reader-outline.is-drawer-open,
+  .reader-study.is-drawer-open {
+    display: flex;
+  }
+
+  .reader-content {
+    padding: var(--space-5) var(--space-6) var(--space-11);
+  }
+}
+
+@media (max-width: 767px) {
+  .reader-outline {
+    width: 90vw;
+  }
+
+  .reader-study {
+    width: 92vw;
+  }
+
+  .reader-content {
+    padding: var(--space-4) var(--layout-mobile-gutter)
+      calc(var(--space-10) + env(safe-area-inset-bottom, 0px));
+  }
+
+  .reader-article {
+    max-width: 100%;
+  }
+
+  .reader-end-mascot {
+    width: 64px;
+  }
+
+  .reader-state-mascot {
+    width: 88px;
+  }
+}
+
+/* ---------- 跳过链接 ---------- */
+/* 固定在视口层：键盘聚焦时才显示，不受正文滚动位置影响 */
+.reader-skip-links {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: var(--z-toast);
+  pointer-events: none;
+}
+
+.reader-skip-links .skip-link {
+  display: block;
+  pointer-events: auto;
+  top: -48px;
+  left: 12px;
+}
+
+.reader-skip-links .skip-link:focus {
+  top: 10px;
+}
+
+/* ---------- 横幅 ---------- */
+.reader-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-xs);
+  line-height: 1.6;
+  flex-wrap: wrap;
+}
+
+.reader-banner--info {
+  background: var(--color-primary-subtle);
+  color: var(--color-primary);
+}
+
+.reader-banner--warning {
+  background: var(--color-warning-subtle);
+  color: var(--color-warning);
+}
+
+.reader-banner--danger {
+  background: var(--color-danger-subtle);
+  color: var(--color-danger);
+}
+
+.reader-banner-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+/* ---------- 正文块锚点与定位高亮 ---------- */
+.reader-block {
+  position: relative;
+  scroll-margin-top: var(--space-3);
+  border-radius: var(--radius-sm);
+}
+
+.reader-block.is-located {
+  animation: reader-locate 1.6s var(--easing-standard);
+}
+
+@keyframes reader-locate {
+  0% {
+    background: var(--reader-highlight);
+    box-shadow: 0 0 0 6px var(--reader-highlight);
+  }
+  70% {
+    background: var(--reader-highlight);
+    box-shadow: 0 0 0 6px var(--reader-highlight);
+  }
+  100% {
+    background: transparent;
+    box-shadow: none;
+  }
+}
+
+.reader-end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-8) 0 var(--space-6);
+  text-align: center;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-tertiary);
+  letter-spacing: 0.08em;
+}
+
+.reader-end-mascot {
+  width: 72px;
+}
+
+/* ---------- 正文骨架 ---------- */
+.reader-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-top: var(--space-4);
+}
+
+.reader-skeleton-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.reader-skeleton-group .skeleton-line {
+  height: 16px;
+  margin-bottom: 0;
+}
+
+.reader-skeleton-translation {
+  margin-top: var(--space-2) !important;
+  height: 20px !important;
+}
+
+/* ---------- 空正文 ---------- */
+.reader-empty {
+  margin-top: var(--space-6);
+}
+
+/* ---------- 回到顶部 ---------- */
+.reader-backtop {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: var(--z-sticky);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-raised);
+  color: var(--color-text-secondary);
+  box-shadow: var(--shadow-md);
+  font-size: var(--font-size-md);
+  cursor: pointer;
+}
+
+.reader-backtop:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary-border);
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .reader-backtop {
+    right: calc(var(--layout-study-drawer) + var(--space-4));
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .reader-backtop {
+    right: calc(var(--layout-study-lg) + var(--space-4));
+  }
+}
+
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .reader-backtop {
+    right: calc(var(--layout-study-xl) + var(--space-4));
+  }
+}
+
+@media (min-width: 1920px) {
+  .reader-backtop {
+    right: calc(var(--layout-study-2xl) + var(--space-4));
+  }
+}
+
+@media (max-width: 767px) {
+  .reader-backtop {
+    width: 48px;
+    height: 48px;
+    right: var(--layout-mobile-gutter);
+    bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* ---------- 阅读状态页（404 / 加载失败 / 解析中） ---------- */
+.reader-state-shell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: var(--space-6);
+  background: var(--color-bg-canvas);
+}
+
+.reader-state-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+  max-width: 560px;
+  padding: var(--space-8);
+}
+
+.reader-state-mascot {
+  width: 96px;
+  margin: 0 auto var(--space-1);
+}
+
+.reader-state-back {
+  align-self: flex-start;
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+  cursor: pointer;
+  margin-bottom: var(--space-2);
+}
+
+.reader-state-back:hover {
+  color: var(--color-primary);
+}
+
+.reader-state-eyebrow {
+  font-size: var(--font-size-2xs);
+  letter-spacing: 0.08em;
+  color: var(--color-text-tertiary);
+}
+
+.reader-state-title {
+  font-family: var(--font-family-serif-en);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1.35;
+  color: var(--color-text-primary);
+  word-break: break-word;
+}
+
+.reader-state-status {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.reader-state-progress {
+  margin-top: var(--space-1);
+}
+
+.reader-state-desc {
+  font-size: var(--font-size-sm);
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+}
+
+.reader-state-error {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-danger);
+  background: var(--color-danger-subtle);
+  color: var(--color-danger);
+  font-size: var(--font-size-xs);
+  line-height: 1.6;
+}
+
+.reader-state-actions {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-top: var(--space-2);
+}
+
+.reader-state-hint {
+  font-size: var(--font-size-2xs);
+  color: var(--color-text-tertiary);
+}
+
+/* ---------- 学习栏 / 目录的内嵌滚动修正 ---------- */
+.reader-outline .outline-sidebar,
+.reader-study .study-panel {
+  height: 100%;
+}
+
+/* ---------- 打印（可选） ---------- */
+@media print {
+  .reader-toolbar,
+  .reader-outline,
+  .reader-study,
+  .reader-backtop,
+  .reader-banner {
+    display: none !important;
+  }
+
+  .reader-main {
+    overflow: visible;
+  }
+
+  .reader-shell {
+    height: auto;
+    overflow: visible;
+  }
+}

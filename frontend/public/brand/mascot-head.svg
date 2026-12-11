@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="PaperLingo 小奶龙头像">
+  <!-- PaperLingo 原创吉祥物「奶黄小龙」· 头像（64×64）· 本项目原创，随项目分发 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M20 16 Q15 5 25 4" stroke="#F0B84A" stroke-width="6"/>
+    <path d="M44 16 Q49 5 39 4" stroke="#F0B84A" stroke-width="6"/>
+  </g>
+  <ellipse cx="11" cy="34" rx="5" ry="8" fill="#F7C86A"/>
+  <ellipse cx="53" cy="34" rx="5" ry="8" fill="#F7C86A"/>
+  <circle cx="32" cy="34" r="24" fill="#FFE6A0" stroke="#E7BC62" stroke-width="1.5"/>
+  <ellipse cx="23" cy="33" rx="3.4" ry="4.4" fill="#3A2E12"/>
+  <ellipse cx="41" cy="33" rx="3.4" ry="4.4" fill="#3A2E12"/>
+  <circle cx="22" cy="31.2" r="1.2" fill="#FFFFFF"/>
+  <circle cx="40" cy="31.2" r="1.2" fill="#FFFFFF"/>
+  <ellipse cx="15" cy="42" rx="4.4" ry="2.4" fill="#FFB3A0" opacity="0.8"/>
+  <ellipse cx="49" cy="42" rx="4.4" ry="2.4" fill="#FFB3A0" opacity="0.8"/>
+  <path d="M28 42 Q32 46 36 42" fill="none" stroke="#3A2E12" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

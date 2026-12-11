@@ -1,0 +1,33 @@
+/* =========================================================
+ * PaperLingo AI · 奶龙装饰共用规则
+ * 仅 MascotDecor.vue 与各页面的装饰插槽使用。
+ * 约束：纯装饰、不接收指针事件、不进 Tab 顺序、不遮挡内容；
+ * 断点隐藏/缩小由各页面 scoped CSS 决定。
+ * ========================================================= */
+
+.mascot {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* 允许的唯一位移动效：hover 上移 2px（只用于可 hover 的引导位） */
+.mascot-hover {
+  transition: transform var(--duration-fast) var(--easing-standard);
+}
+
+.mascot-hover:hover {
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mascot,
+  .mascot-hover {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+}

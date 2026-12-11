@@ -1,0 +1,260 @@
+/* =========================================================
+ * PaperLingo AI · 设计令牌（依据 docs/design/TOKENS-v1.md 与
+ * docs/design/UI-奶黄奶龙视觉-v1.md §2）
+ * 浅色为主题默认；深色变量保留但不作为本版验收范围（P5）。
+ * 组件只允许引用这里的语义变量，禁止写死十六进制色值。
+ *
+ * 奶黄方案双令牌：
+ *   --color-primary  = 墨金 #8A5A00（文字/图标/焦点/进度/选中）
+ *   --color-action-bg= 奶黄 #FFC93C（只做按钮底与装饰底）
+ * 黄色底上一律使用 --color-brand-ink / --color-on-action（#3A2E12）。
+ * 正文对比度：纸面 14.06:1，画布 13.51:1，译文底 13.31:1。
+ * ========================================================= */
+
+:root {
+  /* ---------- 背景 ---------- */
+  --color-bg-canvas: #FFF8E7;
+  --color-bg-surface: #FFFDF7;
+  --color-bg-raised: #FFFFFF;
+  --color-bg-subtle: #FFF4E0;
+  --color-bg-sunken: #FBEFD4;
+  --color-bg-translation: #FFF6E3;
+
+  /* ---------- 边框 ---------- */
+  --color-border-subtle: #F2E4C8;
+  --color-border-default: #E8D5AE;
+  --color-border-control: #A08A5F;
+
+  /* ---------- 文字 ---------- */
+  --color-text-primary: #2E2A20;
+  --color-text-secondary: #5C5346;
+  --color-text-tertiary: #6B6153;
+  --color-text-placeholder: #7A7062;
+  --color-text-disabled: #A99E8C;
+
+  /* ---------- 主色（墨金：只做文字/图标/焦点/进度/选中） ---------- */
+  --color-primary: #8A5A00;
+  --color-primary-hover: #6F4900;
+  --color-primary-active: #5A3B00;
+  --color-primary-subtle: #FFF1C9;
+  --color-primary-border: #F3D289;
+  --color-on-primary: #FFFFFF;
+  --color-on-danger: #FFFFFF;
+  --color-link: #8A5A00;
+  --color-term-underline: #8A6B2F;
+
+  /* ---------- 品牌 / 操作（奶黄只做底） ---------- */
+  --color-brand-yellow: #FFC93C;
+  --color-brand-yellow-soft: #FFE9A8;
+  --color-brand-yellow-deep: #F7B900;
+  --color-brand-ink: #3A2E12;
+  --color-action-bg: #FFC93C;
+  --color-action-bg-hover: #F7B900;
+  --color-action-bg-active: #E9A800;
+  --color-on-action: #3A2E12;
+  --color-pattern-line: #C79A3E;
+  --color-mascot-surface: #FFF3D4;
+  --color-mascot-border: #F0D79A;
+  --shadow-action: 0 1px 0 rgba(90, 64, 10, 0.12);
+
+  /* ---------- 学习 / 状态 ---------- */
+  --color-learning: #0F6B5C;
+  --color-learning-subtle: #E8F3F0;
+  --color-success: #1F6B3A;
+  --color-success-subtle: #E8F5E9;
+  --color-warning: #8A4B00;
+  --color-warning-subtle: #FFEFD6;
+  --color-danger: #B3261E;
+  --color-danger-subtle: #FDECEA;
+
+  /* ---------- 交互 ---------- */
+  --color-selection: #FFE08A;
+  --color-search-hit: #FFF1A0;
+  --color-search-hit-current: #FFD666;
+  --color-focus-ring: #8A5A00;
+  --color-overlay: rgba(58, 46, 18, 0.45);
+  --color-overlay-strong: rgba(58, 46, 18, 0.86);
+  --color-skeleton-shine: rgba(255, 255, 255, 0.45);
+
+  /* ---------- 字体 ---------- */
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-family-serif-en: Georgia, "Times New Roman", "Noto Serif", "Songti SC", serif;
+  --font-family-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  --font-size-2xs: 12px;
+  --font-size-xs: 13px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 22px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 32px;
+  --font-size-reading: 17px;
+  --font-size-reading-min: 15px;
+  --font-size-reading-max: 22px;
+  --font-size-caption: 13px;
+  --font-size-code: 14px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* ---------- 间距 ---------- */
+  --space-0: 0;
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 64px;
+  --space-11: 80px;
+
+  /* ---------- 圆角 ---------- */
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-pill: 999px;
+
+  /* ---------- 阴影（暖棕投影） ---------- */
+  --shadow-sm: 0 1px 2px rgba(90, 64, 10, 0.06);
+  --shadow-md: 0 4px 12px rgba(90, 64, 10, 0.10);
+  --shadow-lg: 0 12px 32px rgba(90, 64, 10, 0.16);
+
+  /* ---------- 层级 ---------- */
+  --z-base: 0;
+  --z-sticky: 100;
+  --z-dropdown: 200;
+  --z-popover: 300;
+  --z-drawer: 400;
+  --z-modal: 500;
+  --z-lightbox: 600;
+  --z-toast: 700;
+
+  /* ---------- 动效 ---------- */
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --duration-slow: 240ms;
+  --easing-standard: cubic-bezier(0.2, 0, 0.2, 1);
+  --easing-exit: cubic-bezier(0.4, 0, 1, 1);
+  --skeleton-duration: 1400ms;
+
+  /* ---------- 布局 ---------- */
+  --layout-nav: 240px;
+  --layout-nav-rail: 64px;
+  --layout-outline-2xl: 260px;
+  --layout-outline-xl: 240px;
+  --layout-outline-lg: 220px;
+  --layout-outline-md: 200px;
+  --layout-study-2xl: 340px;
+  --layout-study-xl: 320px;
+  --layout-study-lg: 296px;
+  --layout-study-drawer: 290px;
+  --layout-toolbar: 56px;
+  --layout-reading-max: 760px;
+  --layout-reading-text: 720px;
+  --layout-reading-column-min: 320px;
+  --layout-page-max: 1200px;
+  --layout-form-max: 720px;
+  --layout-settings-max: 960px;
+  --layout-mobile-gutter: 16px;
+  --layout-tablet-reading: 680px;
+
+  /* ---------- 阅读页专用令牌 ---------- */
+  --reader-font-en: var(--font-family-serif-en);
+  --reader-font-zh: var(--font-family-sans);
+  --reader-size: 17px; /* 由阅读页内联变量覆盖 15–22px */
+  --reader-line-en: 1.75;
+  --reader-line-zh: 1.8;
+  --reader-pair-gap: 6px;
+  --reader-paragraph-gap: 20px;
+  --reader-section-gap: 40px;
+  --reader-paper: #FFFDF7;
+  --reader-measure: 700px;
+  --reader-translation-bg: #FFF6E3;
+  --reader-translation-border: #F0B84A;
+  --reader-caption-size: 13px;
+  --reader-caption-line: 1.6;
+  --reader-figure-radius: 4px;
+  --reader-figure-max-height: 70vh;
+  --reader-term-underline: #8A6B2F;
+  --reader-failed-bg: #FDECEA;
+  --reader-failed-text: #B3261E;
+  --reader-highlight: #FFF1A0;
+  --reader-highlight-text: #2E2A20;
+  --reader-link-underline: #8A5A00;
+}
+
+/* 深色令牌：本版不验收（P5），保留 v1 值并补品牌令牌防未定义 */
+[data-theme="dark"] {
+  --color-bg-canvas: #0F1317;
+  --color-bg-surface: #161C22;
+  --color-bg-raised: #1E262E;
+  --color-bg-subtle: #1B222A;
+  --color-bg-sunken: #0A0E12;
+  --color-bg-translation: #18222C;
+  --color-border-subtle: #26313B;
+  --color-border-default: #2E3A45;
+  --color-border-control: #5C6B79;
+  --color-text-primary: #E7ECF1;
+  --color-text-secondary: #A9B4BF;
+  --color-text-tertiary: #8E9AA6;
+  --color-text-placeholder: #8793A0;
+  --color-text-disabled: #586572;
+  --color-primary: #8FC7FF;
+  --color-primary-hover: #B3DBFF;
+  --color-primary-active: #6FB4F2;
+  --color-primary-subtle: #14283A;
+  --color-primary-border: #33587A;
+  --color-on-primary: #082033;
+  --color-link: #9ACBFF;
+  --color-term-underline: #6FA8D8;
+  --color-learning: #6FD3BF;
+  --color-learning-subtle: #12302C;
+  --color-success: #6FD08C;
+  --color-success-subtle: #122B1B;
+  --color-warning: #E8B55B;
+  --color-warning-subtle: #332A14;
+  --color-danger: #FF8A80;
+  --color-danger-subtle: #381A18;
+  --color-selection: #264A6B;
+  --color-search-hit: #5A4A16;
+  --color-search-hit-current: #E8B55B;
+  --color-focus-ring: #8FC7FF;
+  --color-overlay: rgba(0, 0, 0, 0.64);
+  --color-overlay-strong: rgba(0, 0, 0, 0.90);
+  --color-skeleton-shine: rgba(255, 255, 255, 0.06);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.40);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.56);
+  --color-brand-yellow: #FFD666;
+  --color-brand-yellow-soft: #4A3A14;
+  --color-brand-yellow-deep: #E8B55B;
+  --color-brand-ink: #2A2109;
+  --color-action-bg: #FFD666;
+  --color-action-bg-hover: #FFE08F;
+  --color-action-bg-active: #E8B55B;
+  --color-on-action: #2A2109;
+  --color-pattern-line: #7A6533;
+  --color-mascot-surface: #3A3218;
+  --color-mascot-border: #5A4A22;
+  --shadow-action: 0 1px 0 rgba(0, 0, 0, 0.40);
+  --reader-paper: #161C22;
+  --reader-translation-bg: #18222C;
+  --reader-translation-border: #33587A;
+  --reader-term-underline: #6FA8D8;
+  --reader-failed-bg: #381A18;
+  --reader-failed-text: #FF8A80;
+  --reader-highlight: #5A4A16;
+  --reader-highlight-text: #FFF3C4;
+  --reader-link-underline: #9ACBFF;
+}

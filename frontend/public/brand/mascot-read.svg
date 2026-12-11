@@ -1,0 +1,45 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="PaperLingo 小奶龙抱着书阅读">
+  <!-- PaperLingo 原创吉祥物「奶黄小龙」· 阅读（160×160）· 本项目原创，随项目分发 -->
+  <ellipse cx="80" cy="155" rx="36" ry="5.5" fill="#EFDFB8" opacity="0.55"/>
+
+  <path d="M104 126 C128 128 142 114 139 101 C134 113 122 118 106 115 Z" fill="#F7C86A" stroke="#E7BC62" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <ellipse cx="64" cy="150" rx="10" ry="5.5" fill="#F7C86A"/>
+  <ellipse cx="96" cy="150" rx="10" ry="5.5" fill="#F7C86A"/>
+
+  <path d="M80 92 C58 92 46 108 46 124 C46 138 60 146 80 146 C100 146 114 138 114 124 C114 108 102 92 80 92 Z" fill="#FFD97A" stroke="#E7BC62" stroke-width="1.5"/>
+
+  <path d="M52 118 Q40 112 36 102" fill="none" stroke="#FFD97A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M108 118 Q120 112 124 102" fill="none" stroke="#FFD97A" stroke-width="12" stroke-linecap="round"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M56 30 Q52 14 62 10" stroke="#F0B84A" stroke-width="9"/>
+    <path d="M104 30 Q108 14 98 10" stroke="#F0B84A" stroke-width="9"/>
+  </g>
+  <ellipse cx="38" cy="72" rx="7" ry="10" fill="#F7C86A"/>
+  <ellipse cx="122" cy="72" rx="7" ry="10" fill="#F7C86A"/>
+  <circle cx="80" cy="64" r="43" fill="#FFE6A0" stroke="#E7BC62" stroke-width="1.5"/>
+
+  <ellipse cx="66" cy="64" rx="5" ry="6.2" fill="#3A2E12"/>
+  <ellipse cx="94" cy="64" rx="5" ry="6.2" fill="#3A2E12"/>
+  <circle cx="64.6" cy="61.8" r="1.7" fill="#FFFFFF"/>
+  <circle cx="92.6" cy="61.8" r="1.7" fill="#FFFFFF"/>
+  <g fill="none" stroke="#3A2E12" stroke-width="2.2">
+    <circle cx="66" cy="64" r="12" opacity="0.85"/>
+    <circle cx="94" cy="64" r="12" opacity="0.85"/>
+    <path d="M78 64 h4" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <ellipse cx="50" cy="80" rx="6.6" ry="3.6" fill="#FFB3A0" opacity="0.8"/>
+  <ellipse cx="110" cy="80" rx="6.6" ry="3.6" fill="#FFB3A0" opacity="0.8"/>
+  <path d="M76 84 Q80 87 84 84" fill="none" stroke="#3A2E12" stroke-width="2" stroke-linecap="round"/>
+
+  <g>
+    <path d="M80 120 C68 112 54 112 46 116 L46 140 C54 136 68 136 80 144 Z" fill="#FFFDF7" stroke="#E7BC62" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M80 120 C92 112 106 112 114 116 L114 140 C106 136 92 136 80 144 Z" fill="#FFFDF7" stroke="#E7BC62" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M80 120 V144" stroke="#E7BC62" stroke-width="1.5" stroke-linecap="round"/>
+    <g stroke="#DCC59A" stroke-width="1.4" stroke-linecap="round">
+      <path d="M53 122 h19 M53 128 h19 M53 134 h14"/>
+      <path d="M88 122 h19 M88 128 h19 M88 134 h14"/>
+    </g>
+  </g>
+</svg>

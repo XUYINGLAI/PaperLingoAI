@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="PaperLingo 小奶龙挥手打招呼">
+  <!-- PaperLingo 原创吉祥物「奶黄小龙」· 打招呼（160×160）· 本项目原创，随项目分发 -->
+  <ellipse cx="80" cy="155" rx="36" ry="5.5" fill="#EFDFB8" opacity="0.55"/>
+
+  <path d="M104 124 C126 126 141 112 138 99 C133 111 122 116 106 113 Z" fill="#F7C86A" stroke="#E7BC62" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M104 104 q18 -10 23 4 q-14 0 -20 9 z" fill="#FFE9A8" stroke="#E7BC62" stroke-width="1.3" stroke-linejoin="round"/>
+
+  <ellipse cx="64" cy="150" rx="10" ry="5.5" fill="#F7C86A"/>
+  <ellipse cx="96" cy="150" rx="10" ry="5.5" fill="#F7C86A"/>
+
+  <path d="M80 90 C57 90 45 106 45 123 C45 138 59 147 80 147 C101 147 115 138 115 123 C115 106 103 90 80 90 Z" fill="#FFD97A" stroke="#E7BC62" stroke-width="1.5"/>
+  <ellipse cx="80" cy="126" rx="21" ry="17" fill="#FFF6DE"/>
+
+  <path d="M51 116 Q38 108 33 97" fill="none" stroke="#FFD97A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="32" cy="93" r="7" fill="#FFE6A0" stroke="#E7BC62" stroke-width="1.2"/>
+
+  <path d="M109 116 Q122 106 128 93" fill="none" stroke="#FFD97A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="130" cy="89" r="7.5" fill="#FFE6A0" stroke="#E7BC62" stroke-width="1.2"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M56 30 Q52 14 62 10" stroke="#F0B84A" stroke-width="9"/>
+    <path d="M104 30 Q108 14 98 10" stroke="#F0B84A" stroke-width="9"/>
+  </g>
+  <ellipse cx="38" cy="72" rx="7" ry="10" fill="#F7C86A"/>
+  <ellipse cx="122" cy="72" rx="7" ry="10" fill="#F7C86A"/>
+  <circle cx="80" cy="64" r="43" fill="#FFE6A0" stroke="#E7BC62" stroke-width="1.5"/>
+
+  <ellipse cx="66" cy="62" rx="5.2" ry="6.6" fill="#3A2E12"/>
+  <ellipse cx="94" cy="62" rx="5.2" ry="6.6" fill="#3A2E12"/>
+  <circle cx="64.4" cy="59.6" r="1.8" fill="#FFFFFF"/>
+  <circle cx="92.4" cy="59.6" r="1.8" fill="#FFFFFF"/>
+  <ellipse cx="53" cy="78" rx="7.2" ry="4" fill="#FFB3A0" opacity="0.8"/>
+  <ellipse cx="107" cy="78" rx="7.2" ry="4" fill="#FFB3A0" opacity="0.8"/>
+  <path d="M72 77 Q80 86 88 77" fill="none" stroke="#3A2E12" stroke-width="2.4" stroke-linecap="round"/>
+
+  <path d="M133 56 l2.6 5.4 5.4 2.6 -5.4 2.6 -2.6 5.4 -2.6 -5.4 -5.4 -2.6 5.4 -2.6 Z" fill="#FFC93C" opacity="0.9"/>
+  <circle cx="26" cy="66" r="2.4" fill="#FFC93C" opacity="0.75"/>
+</svg>

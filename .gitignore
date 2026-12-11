@@ -1,0 +1,70 @@
+# 本地配置和凭据
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+
+# Python 虚拟环境、缓存和打包产物
+.venv/
+.venv.*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# 前端依赖、构建与测试产物
+node_modules/
+.vite/
+coverage/
+playwright-report/
+test-results/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 本地上传文件、数据库、日志与备份
+/backend/data/
+/_my_impl_backup/
+/_verify_tmp/
+*.pdf
+!/symmetry-11-00694.pdf
+*.docx
+~$*
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.log.*
+*.dump
+*.sql.gz
+*.bak
+*.tmp
+
+# 本地演示素材与验收证据
+/frontend/public/brand/local-nailong/
+/docs/testing/evidence/
+/docs/frontend/screenshots/
+/docs/design/review-2026-12-09/
+/docs/design/reader-arxiv.png
+/docs/design/reader-preview.png
+
+# 编辑器和操作系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

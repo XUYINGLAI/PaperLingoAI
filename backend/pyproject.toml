@@ -1,0 +1,30 @@
+# PaperLingo AI 后端环境定义（uv 管理）
+# 说明：经项目负责人授权，用 uv 重建 backend/.venv；依赖清单与实施契约 0.1 一致。
+[project]
+name = "paperlingo-backend"
+version = "0.1.0"
+description = "PaperLingo AI 后端（FastAPI + SQLAlchemy + PyMuPDF + DeepSeek）"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "sqlalchemy>=2.0",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.2",
+    "python-multipart>=0.0.9",
+    "pymupdf>=1.24",
+    "pymupdf-layout>=1.25",
+    "pymupdf4llm>=0.0.5",
+    "python-docx>=1.1",
+    "httpx>=0.27",
+    "pillow>=10.0",
+    "psycopg2-binary>=2.9",
+    "redis>=5.0",
+    "lxml>=5.0",
+    "tabulate>=0.9",
+    "PyYAML>=6.0",
+]
+
+[tool.uv]
+# 纯虚拟项目，不把项目自身安装进环境
+package = false

@@ -1,0 +1,32 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="PaperLingo 小奶龙有点沮丧">
+  <!-- PaperLingo 原创吉祥物「奶黄小龙」· 空态/失败（160×160）· 本项目原创，随项目分发 -->
+  <ellipse cx="80" cy="155" rx="36" ry="5.5" fill="#EFDFB8" opacity="0.55"/>
+
+  <path d="M104 128 C126 130 140 118 137 106 C133 117 122 121 106 118 Z" fill="#F7C86A" stroke="#E7BC62" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <ellipse cx="64" cy="150" rx="10" ry="5.5" fill="#F7C86A"/>
+  <ellipse cx="96" cy="150" rx="10" ry="5.5" fill="#F7C86A"/>
+
+  <path d="M80 92 C57 92 45 108 45 124 C45 138 59 147 80 147 C101 147 115 138 115 124 C115 108 103 92 80 92 Z" fill="#FFD97A" stroke="#E7BC62" stroke-width="1.5"/>
+  <ellipse cx="80" cy="128" rx="20" ry="16" fill="#FFF6DE"/>
+
+  <path d="M51 118 Q41 126 39 136" fill="none" stroke="#FFD97A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M109 118 Q119 126 121 136" fill="none" stroke="#FFD97A" stroke-width="12" stroke-linecap="round"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M56 32 Q54 22 60 19" stroke="#F0B84A" stroke-width="8" opacity="0.9"/>
+    <path d="M104 32 Q106 22 100 19" stroke="#F0B84A" stroke-width="8" opacity="0.9"/>
+  </g>
+  <ellipse cx="38" cy="74" rx="7" ry="10" fill="#F7C86A"/>
+  <ellipse cx="122" cy="74" rx="7" ry="10" fill="#F7C86A"/>
+  <circle cx="80" cy="68" r="43" fill="#FFE6A0" stroke="#E7BC62" stroke-width="1.5"/>
+
+  <path d="M58 66 q7 6 14 0" fill="none" stroke="#3A2E12" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M88 66 q7 6 14 0" fill="none" stroke="#3A2E12" stroke-width="2.8" stroke-linecap="round"/>
+  <ellipse cx="53" cy="82" rx="7" ry="3.8" fill="#FFB3A0" opacity="0.7"/>
+  <ellipse cx="107" cy="82" rx="7" ry="3.8" fill="#FFB3A0" opacity="0.7"/>
+  <path d="M74 88 Q80 84 86 88" fill="none" stroke="#3A2E12" stroke-width="2.2" stroke-linecap="round"/>
+
+  <path d="M99 74 q5 8 0 12 q-5 -4 0 -12 z" fill="#8FC7FF" opacity="0.9"/>
+  <path d="M34 52 l1.6 3.4 3.4 1.6 -3.4 1.6 -1.6 3.4 -1.6 -3.4 -3.4 -1.6 3.4 -1.6 Z" fill="#F0B84A" opacity="0.55"/>
+</svg>

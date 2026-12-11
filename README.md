@@ -94,13 +94,13 @@ Windows 根目录的 `一键启动.cmd` 适用于已有 `backend/.venv` 和项�
 - **翻译边界**　用于翻译或生成释义的文本和必要上下文会发送到配置的模型服务。译文质量和耗时取决于文档及模型。公式、引用和表格可保留原文，表格译文属于路线图。
 - **账号**　后端包含注册与登录 API。当前前端按本地单用户流程使用，多用户入口和部署验收仍待完成。
 - **PRD 规划**　论文问答、长难句解释、章节总结、高亮批注、译文编辑、双语 DOCX 导出、Zotero 集成和多人协作。详见 [产品需求](docs/PRD/PRD_论文双语阅读与英语学习平台.md)。
-- **演示素材**　阅读器等页面的装饰组件在本地演示图片缺失时回退到仓库中的 SVG。公开发布前应使用有权分发的截图和示例文档。浏览器标签页图标当前仍指向本地演示图片。
 
 ## 演示资料
 
-- [随仓库提供的 PDF](symmetry-11-00694.pdf) 来自 *Symmetry* 2019, 11(5), 694，可用于体验论文上传、图表展示和双语阅读。见[期刊原文](https://doi.org/10.3390/sym11050694)和 [CC BY 4.0 许可](https://creativecommons.org/licenses/by/4.0/)。
-- 《Attention Is All You Need》可从 [arXiv 原文页](https://arxiv.org/abs/1706.03762) 下载，或直接在导入页粘贴该地址。
-- [原创 SVG 插画](frontend/public/brand) 随仓库提供，包含首页、阅读和复习等场景的装饰素材。
+- [Symmetry 论文 PDF](symmetry-11-00694.pdf) 可用于体验导入、图表展示和双语阅读。来源为 *Symmetry* 2019, 11(5), 694，见[期刊原文](https://doi.org/10.3390/sym11050694)和 [CC BY 4.0 许可](https://creativecommons.org/licenses/by/4.0/)。
+- [《Attention Is All You Need》PDF](注意力机制.pdf) 和[单页样例](backend/data/samples/sample.pdf)可用于测试论文解析。作者为 Ashish Vaswani 等，见 [arXiv 原文页](https://arxiv.org/abs/1706.03762)。
+- [示意图 DOCX](示意图.docx) 可用于体验 DOCX 内嵌图片的解析和展示。
+- [奶龙演示图片](frontend/public/brand/local-nailong)来源为第七印象文化传媒（深圳）有限公司的官方素材。[原创 SVG 插画](frontend/public/brand)也随仓库提供，页面装饰组件在演示图片缺失时会回退到 SVG。
 
 ## 验证
 

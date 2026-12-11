@@ -37,12 +37,17 @@ yarn-error.log*
 pnpm-debug.log*
 
 # 本地上传文件、数据库、日志与备份
-/backend/data/
+/backend/data/*
+!/backend/data/samples/
+/backend/data/samples/*
 /_my_impl_backup/
 /_verify_tmp/
 *.pdf
 !/symmetry-11-00694.pdf
+!/注意力机制.pdf
+!/backend/data/samples/sample.pdf
 *.docx
+!/示意图.docx
 ~$*
 *.db
 *.db-*
@@ -54,8 +59,10 @@ pnpm-debug.log*
 *.bak
 *.tmp
 
-# 本地演示素材与验收证据
-/frontend/public/brand/local-nailong/
+# 演示图片白名单与本地验收证据
+/frontend/public/brand/local-nailong/*
+!/frontend/public/brand/local-nailong/nailong-0[1-6].png
+!/frontend/public/brand/local-nailong/favicon-nailong.png
 /docs/testing/evidence/
 /docs/frontend/screenshots/
 /docs/design/review-2026-12-09/
